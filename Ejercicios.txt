@@ -1,0 +1,43 @@
+Dame 1 ejercicio o mas por cada tema de react. Pero que cada ejercicio me pida resolver 1 cosa a la vez:
+-Componentes y props y el prop children
+-Diferentes Eventos
+-useState de string, number, boolean, array y object
+-Renderizado condicional: if, &&, ?: y early return
+-Renderizado de listas: map, filter, find, some, every, sort, reduce
+-Formularios controlados con campos: text, number, radio, checkbox(con solo 1 o varias opciones), select, textarea, date.
+
+
+
+
+
+Dame 1 solo ejercicio de react que incluya:
+-Componentes y props y el prop children
+-Diferentes Eventos
+-useState de string, number, boolean, array y object
+-Renderizado condicional: if, &&, ?: y early return
+-Renderizado de listas: map, filter, find, some, every, sort, reduce
+-Formularios controlados con campos: text, number, radio, checkbox(con solo 1 o varias opciones), select, textarea, date.
+
+
+Estado local
+Información que solamente necesita un componente.
+
+Ejemplo: TaskForm necesita guardar el texto que el usuario está escribiendo.
+
+No tiene sentido que App guarde cada letra que se escribe si ningún otro componente necesita esa información.
+
+Estado compartido
+Información que necesitan varios componentes.
+
+Ejemplo: la lista de tareas.
+
+App guarda las tareas y se las pasa a TaskList y TaskStats.
+
+Así ambos trabajan con la misma información.
+
+Funciones
+Acciones que un componente necesita solicitar a otro.
+
+Ejemplo: TaskItem tiene un botón para eliminar una tarea.
+
+Pero no necesita ser dueño del array de tareas. Simplemente llama a una función que recibe mediante props.
